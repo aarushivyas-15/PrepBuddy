@@ -1,0 +1,166 @@
+.create-page {
+  min-height: 100vh;
+  background: #050a18;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 20px;
+  color: white;
+}
+
+.create-box {
+  width: 100%;
+  max-width: 430px;
+}
+
+.create-title {
+  font-size: 30px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.create-subtitle {
+  color: #94a3b8;
+  font-size: 15px;
+  margin: 6px 0 28px;
+}
+
+.steps {
+  display: flex;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.step {
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background: #1e293b;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.step.active {
+  background: #2563eb;
+  color: white;
+}
+
+.step-line {
+  width: 38px;
+  height: 1px;
+  background: #334155;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.form-group {
+  flex: 1;
+  margin-bottom: 17px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #d1d5db;
+  margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  height: 44px;
+  padding: 0 12px;
+  background: #0b1222;
+  border: 1px solid #26334d;
+  border-radius: 9px;
+  color: white;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.form-group input::placeholder {
+  color: #718096;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.password-note {
+  font-size: 11px;
+  color: #718096;
+  margin-top: 6px;
+}
+
+.create-button {
+  width: 100%;
+  height: 44px;
+  border: none;
+  border-radius: 9px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: 0.2s;
+}
+
+.create-button:hover {
+  background: #1d4ed8;
+}
+
+.button-row {
+  display: flex;
+  gap: 10px;
+}
+
+.button-row .create-button {
+  flex: 1;
+}
+
+.back-button {
+  height: 44px;
+  padding: 0 15px;
+  border: 1px solid #26334d;
+  border-radius: 9px;
+  background: transparent;
+  color: #cbd5e1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  background: #0b1222;
+}
+
+.login-text {
+  text-align: center;
+  margin-top: 22px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.login-text a {
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+.login-text a:hover {
+  color: #93c5fd;
+}
